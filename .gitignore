@@ -1,0 +1,9 @@
+# .gitignore
+yolov8n.pt
+__pycache__/
+*.pyc
+.env
+temp_video.mp4
+output/
+*.egg-info/
+.streamlit/secrets.toml
